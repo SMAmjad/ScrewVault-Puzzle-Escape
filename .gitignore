@@ -1,0 +1,117 @@
+# ======================
+# Godot 4 — Core Ignores
+# ======================
+
+# Godot-specific metadata and cache
+.godot/
+*.uid
+
+# Mono/C# build artifacts (if using C#)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Export presets (contains sensitive paths — do not commit)
+export_presets.cfg
+
+# Exported binaries and builds
+*.apk
+*.aab
+*.ipa
+*.exe
+*.x86_64
+*.x86
+*.arm64-v8a
+*.arm32
+*.wasm
+*.pck
+*.zip
+
+# ======================
+# Android
+# ======================
+
+android/build/
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/release/
+android/app/*.keystore
+*.keystore
+*.jks
+
+# ======================
+# iOS
+# ======================
+
+ios/build/
+*.xcworkspace/
+*.xcodeproj/xcuserdata/
+Pods/
+DerivedData/
+*.ipa
+
+# ======================
+# macOS
+# ======================
+
+.DS_Store
+__MACOSX/
+*.AppleDouble
+
+# ======================
+# Windows
+# ======================
+
+Thumbs.db
+desktop.ini
+
+# ======================
+# Linux
+# ======================
+
+*~
+
+# ======================
+# Editor & IDE
+# ======================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# Environment & Secrets
+# ======================
+
+.env
+.env.local
+*.secret
+config.local.*
+
+# ======================
+# Logs & Temp Files
+# ======================
+
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+logs/
+
+# ======================
+# Large Assets (use Git LFS instead)
+# ======================
+
+# Uncomment if storing large audio/video assets
+# *.mp3
+# *.ogg
+# *.wav
+# *.mp4
+# *.webm
+
+# Uncomment if storing large textures
+# *.psd
+# *.tga
